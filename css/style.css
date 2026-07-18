@@ -374,5 +374,10 @@ button {
 }
 
 .footer_wrapper .copyright-text a {
-color: var(--primary-text);
+  color: var(--primary-text);
+}
+
+.pic {
+  object-fit: cover;
+  object-position: top;
 }
